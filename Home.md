@@ -1,5 +1,6 @@
 # About Lodi Mult
-This is a 3hp passive 2x4 multiple for Eurorack that is intended to be stylish and easy for DIY.
+This is a 3hp passive 2x4 multiple for Eurorack that is intended to be stylish and easy for DIY. A simple signal expander, this building block module allows either standard multiplication of signals, or ([with modifications](https://github.com/NorthCoastModularCollective/Mult/wiki/Modifications)), the ability to switch signal flow or perform simple digital logic (such as “OR”).
+
 Specs:
 * 3hp
 * passive (no power draw/doesn't plug into power bus)
