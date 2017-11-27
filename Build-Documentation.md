@@ -23,3 +23,7 @@
 Carefully use pliers to tighten the nuts a little more. Tip: You can put masking tape on your pliers to make sure you don't scratch the panel. 
 ![](https://github.com/NorthCoastModularCollective/Mult/blob/master/images/IMG_1498.JPG)
 
+DONE!
+Your finished Lodi Mult should look like this:
+![](https://github.com/NorthCoastModularCollective/Mult/blob/master/images/FinishedMult-Top.png)
+
