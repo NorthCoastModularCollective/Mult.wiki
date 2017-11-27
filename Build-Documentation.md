@@ -1,7 +1,16 @@
+BOM: 
+* One blue PCB
+* One white panel
+* Eight jacks
+* Eight nuts for the jacks
 
+All the parts:
+![](https://github.com/NorthCoastModularCollective/Mult/blob/master/images/IMG_1484.JPG)
 
+The front and back of the blue PCB:
 ![](https://github.com/NorthCoastModularCollective/Mult/blob/master/images/IMG_1485.JPG)
 
+The front and back of the white panel:
 ![](https://github.com/NorthCoastModularCollective/Mult/blob/master/images/IMG_1486.JPG)
 
 1. Place the jacks on the PCB. 
